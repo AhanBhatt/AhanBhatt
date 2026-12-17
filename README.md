@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/readme-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/readme-light.svg">
-    <img alt="Ahan Bhatt, software and AI engineer. Open to work. Visit my portfolio." src="./assets/readme-dark.svg">
+    <img alt="Ahan Bhatt, software and AI engineer working on customer deployments, AI applications and GPU systems. Open to work. Visit my portfolio." src="./assets/readme-dark.svg">
   </picture>
 </a>
 
