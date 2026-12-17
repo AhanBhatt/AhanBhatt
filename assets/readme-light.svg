@@ -37,22 +37,23 @@ text, tspan { white-space: pre; } .ascii { fill: #24292f; } .key { fill: #cf222e
   </text>
   <text>
   <tspan x="455" y="34" class="value">ahan@portfolio </tspan><tspan class="cc">------------------------------------------------</tspan>
-  <tspan x="455" y="68" class="cc">*</tspan><tspan class="key">  Role:     </tspan><tspan class="cc"> .. </tspan><tspan class="value">AI Researcher + ML Engineer</tspan>
+  <tspan x="455" y="68" class="cc">*</tspan><tspan class="key">  Role:     </tspan><tspan class="cc"> .. </tspan><tspan class="value">Software &amp; AI Engineer | Open to work</tspan>
   <tspan x="455" y="92" class="cc">*</tspan><tspan class="key">  Edu:      </tspan><tspan class="cc"> .. </tspan><tspan class="value">MS CSE @ UCSC, BTech CE @ Indus</tspan>
-  <tspan x="455" y="116" class="cc">*</tspan><tspan class="key">  Focus:    </tspan><tspan class="cc"> .. </tspan><tspan class="value">Fast, reliable, trustworthy AI</tspan>
-  <tspan x="455" y="140" class="cc">*</tspan><tspan class="key">  Exp:      </tspan><tspan class="cc"> .. </tspan><tspan class="value">AIEA[10mo], Growexx[1y1mo], Intellytics[2y], ISRO[5mo]</tspan>
-  <tspan x="455" y="164" class="cc">*</tspan><tspan class="key">  Stack:    </tspan><tspan class="cc"> .. </tspan><tspan class="value">Python, C++20, CUDA, Triton</tspan>
-  <tspan x="455" y="188" class="cc">*</tspan><tspan class="key">  ML:       </tspan><tspan class="cc"> .. </tspan><tspan class="value">PyTorch, custom IRs, HPC</tspan>
-  <tspan x="455" y="212" class="cc">*</tspan><tspan class="key">  Data:     </tspan><tspan class="cc"> .. </tspan><tspan class="value">PostgreSQL, FHIR, hybrid RAG</tspan>
-  <tspan x="455" y="236" class="cc">*</tspan><tspan class="key">  Infra:    </tspan><tspan class="cc"> .. </tspan><tspan class="value">AWS, Docker, CMake, Bazel</tspan>
-  <tspan x="455" y="260" class="cc">*</tspan><tspan class="key">  Builds:   </tspan><tspan class="cc"> .. </tspan><tspan class="value">CacheIR, BreakPoint, ReliaGuard</tspan>
-  <tspan x="455" y="284" class="cc">*</tspan><tspan class="key">  Agents:   </tspan><tspan class="cc"> .. </tspan><tspan class="value">LangGraph, MCP, guardrails, HITL</tspan>
+  <tspan x="455" y="116" class="cc">*</tspan><tspan class="key">  Focus:    </tspan><tspan class="cc"> .. </tspan><tspan class="value">GPU inference, compilers, LLM evaluation</tspan>
+  <tspan x="455" y="140" class="cc">*</tspan><tspan class="key">  Exp:      </tspan><tspan class="cc"> .. </tspan><tspan class="value">Growexx[1y1mo], ISRO[5mo], Intellytics[2y]</tspan>
+  <tspan x="455" y="164" class="cc">*</tspan><tspan class="key">  Stack:    </tspan><tspan class="cc"> .. </tspan><tspan class="value">Python, C++, CUDA, Triton</tspan>
+  <tspan x="455" y="188" class="cc">*</tspan><tspan class="key">  ML:       </tspan><tspan class="cc"> .. </tspan><tspan class="value">PyTorch, KV caching, quantization</tspan>
+  <tspan x="455" y="212" class="cc">*</tspan><tspan class="key">  Data:     </tspan><tspan class="cc"> .. </tspan><tspan class="value">PostgreSQL, Snowflake, Neo4j, FHIR, hybrid RAG</tspan>
+  <tspan x="455" y="236" class="cc">*</tspan><tspan class="key">  Infra:    </tspan><tspan class="cc"> .. </tspan><tspan class="value">AWS, Docker, Kubernetes, Kafka, Temporal</tspan>
+  <tspan x="455" y="260" class="cc">*</tspan><tspan class="key">  Builds:   </tspan><tspan class="cc"> .. </tspan><tspan class="value">PageTurn, Redline, CacheIR, BreakPoint</tspan>
+  <tspan x="455" y="284" class="cc">*</tspan><tspan class="key">  Research: </tspan><tspan class="cc"> .. </tspan><tspan class="value">AIEA[10mo], AIISC[1y, part-time]</tspan>
   <tspan x="455" y="308" class="cc">*</tspan><tspan class="key">  Papers:   </tspan><tspan class="cc"> .. </tspan><tspan class="value">IEEE Xplore, arXiv, AAAI Workshop</tspan>
-  <tspan x="455" y="346" class="cc">- Contact -------------------------------------------------------</tspan>
+  <tspan x="455" y="332" class="cc">*</tspan><tspan class="key">  OSS:      </tspan><tspan class="cc"> .. </tspan><tspan class="value">EwokOS | KudaPool, KudaQuant</tspan>
+  <tspan x="455" y="356" class="cc">- Contact -------------------------------------------------------</tspan>
   <tspan x="455" y="380" class="cc">*</tspan><tspan class="key">  Email:    </tspan><tspan class="cc"> ..... </tspan><tspan class="value">bhattahan@gmail.com</tspan>
   <tspan x="455" y="404" class="cc">*</tspan><tspan class="key">  GitHub:   </tspan><tspan class="cc"> .... </tspan><tspan class="value">github.com/AhanBhatt</tspan>
   <tspan x="455" y="428" class="cc">*</tspan><tspan class="key">  LinkedIn: </tspan><tspan class="cc"> .. </tspan><tspan class="value">linkedin.com/in/ahan-bhatt</tspan>
   <tspan x="455" y="452" class="cc">*</tspan><tspan class="key">  Scholar:  </tspan><tspan class="cc"> ............ </tspan><tspan class="value">gteC3uwAAAAJ</tspan>
-  <tspan x="455" y="476" class="cc">*</tspan><tspan class="key">  Repo:     </tspan><tspan class="cc"> ......... </tspan><tspan class="value">AhanBhatt profile</tspan>
+  <tspan x="455" y="476" class="cc">*</tspan><tspan class="key">  Portfolio:</tspan><tspan class="cc"> .. </tspan><tspan class="value">ahanbhatt.github.io/Personal-Website/</tspan>
   </text>
 </svg>
